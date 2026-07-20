@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit these, they have secret API keys
+.env
+.env.local
+
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+env/
+venv/
+.venv/
+
+# ChromaDB vector database (local only — re-ingest PDFs after cloning)
+chroma_db/
+temp_uploads/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
